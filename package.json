@@ -51,7 +51,7 @@
     "typescript": "^5.0.4",
     "viem": "~1.0.0",
     "vite": "^4.0.4",
-    "vitest": "^0.31.1"
+    "vitest": "^4.1.0"
   },
   "simple-git-hooks": {
     "pre-commit": "pnpm format && pnpm lint:fix"
